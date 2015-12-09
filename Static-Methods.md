@@ -2,7 +2,7 @@
 
 ### Scrollbar.init( element, [options] )
 
-[-> Available options](https://github.com/idiotWu/smooth-scrollbar/wiki/Scrollbar-Options)
+[-> Available options](https://github.com/idiotWu/smooth-scrollbar/wiki/Options-Field)
 
 Init scrollbar on given element, and returns scrollbar instance:
 
