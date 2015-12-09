@@ -1,3 +1,5 @@
+## Available Options for Scrollbar
+
 | parameter | type | default | description |
 | :--------: | :--: | :-----: | :----------: |
 | speed | Number | 1 | scrolling speed|
