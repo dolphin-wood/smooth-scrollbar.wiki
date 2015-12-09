@@ -4,7 +4,7 @@ This plugin will modify your DOM content by the following steps:
 
 2. save container's children elements
 
-3. set container.innerHTML to be
+3. set `container.innerHTML` to be
     ```html
        <article class="scroll-content"></article>
        <aside class="scrollbar-track scrollbar-track-x">
