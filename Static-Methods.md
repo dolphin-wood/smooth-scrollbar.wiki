@@ -1,0 +1,65 @@
+## All static methods on `Scrollbar` constructor
+
+### Scrollbar.init( element, [options] )
+
+Init scrollbar on given element, and returns scrollbar instance:
+
+```javascript
+const scrollbar = Scrollbar.init(document.body, { speed: 0.75 });
+```
+
+### Scrollbar.initAll( [options] )
+
+Automatically init scrollbar on all elements refer to selector `scrollbar, [scrollbar], [data-scrollbar]`, returns an array of scrollbars collection:
+
+```html
+<scrollbar> ... </scrollbar>
+
+<article scrollbar> ... </article>
+
+<article data-scrollbar> ... </article>
+```
+
+```javascript
+Scrollbar.initAll();
+```
+
+### Scrollbar.has( element )
+
+Check if scrollbar exists on given element:
+
+```javascript
+Scrollbar.init(document.body);
+
+Scrollbar.has(document.body); // true
+```
+
+### Scrollbar.get( element )
+
+Get scrollbar on the given element, if no scrollbar instance exsits, return `undefined`:
+
+```javascript
+const scrollbar = Scrollbar.init(document.body);
+
+Scrollbar.get(document.body) === scrollbar; // true
+
+Scrollbar.get(document.documentElement); // undefined
+```
+
+### Scrollbar.getAll()
+
+Return an array that contains all scrollbar instances:
+
+```javascript
+Scrollbar.getAll(); // [ SmoothScrollbar, SmooScrollbar, ... ]
+
+```
+
+
+### Scrollbar.destroy( element )
+
+Remove scrollbar on the given element, same as `scrollbar#destroy()` method.
+
+### Scrollbar.destroyAll()
+
+Remove all scrollbar instances.
