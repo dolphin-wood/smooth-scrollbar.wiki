@@ -1,4 +1,12 @@
-## All static methods on `Scrollbar` constructor
+## Static methods on `Scrollbar` constructor
+
+- [Scrollbar.init( element, [options] )](#scrollbarinit-element-options-)
+- [Scrollbar.initAll( [options] )](#scrollbarinitall-options-)
+- [Scrollbar.has( element )](#scrollbarhas-element-)
+- [Scrollbar.get( element )](#scrollbarget-element-)
+- [Scrollbar.getAll()](#scrollbargetall)
+- [Scrollbar.destroy( element )](#scrollbardestroy-element-)
+- [Scrollbar.destroyAll()](#scrollbardestroyall)
 
 ### Scrollbar.init( element, [options] )
 
