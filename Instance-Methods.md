@@ -1,5 +1,18 @@
 ## Instance methods
 
+- [instance#update( [callback] )](#instanceupdate-callback-)
+- [instance#getSize()](#instancegetsize)
+- [instance#setPosition( x, y )](#instancesetposition-x-y-)
+- [instance#scrollTo( x, y, [duration], [callback] )](#instancescrollto-x-y-duration-callback-)
+- [instance#addListener( fn )](#instanceaddlistener-fn-)
+- [instance#removeListener( fn )](#instanceremovelistener-fn-)
+- [instance#infiniteScroll( callback, [threshold] )](#instanceinfinitescroll-callback-threshold-)
+- [instance#destroy()](#instancedestroy)
+- [instance#getContentElem()](#instancegetcontentelem)
+- [instance#showTrack( direction )](#instanceshowtrack-direction-)
+- [instance#hideTrack()](#instancehidetrack)
+
+
 ### instance#update( [callback] )
 
 By default, scrollbar is updated with **100ms** debounce. You can call `instance#update()` to force an update, this will be useful when you modified contents inside scrollbar.
