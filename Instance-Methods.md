@@ -1,0 +1,138 @@
+## Instance methods
+
+### instance#update( [callback] )
+
+By default, scrollbar is updated with **100ms** debounce. You can call `instance#update()` to force an update, this will be useful when you modified contents inside scrollbar.
+
+
+Callback will be invoked with scroolbar instance after scrollbar updated:
+
+```javascript
+// insert some content to scrollbar instance...
+
+// force an update
+instance.update((scrollbar) => {
+    // ...
+});
+```
+
+### instance#getSize()
+
+Return the size of scrollbar container and scroll content, it may be something like this:
+
+```javascript
+{
+    container: {
+        width: 600,
+        height: 400
+    },
+    content: {
+        width: 1000,
+        height: 3000
+    }
+}
+```
+
+
+### instance#setPosition( x, y )
+
+Like `window.scrollTo()`, scroll content will be set to the given position immediately.
+
+### instance#scrollTo( x, y, [duration], [callback] )
+
+Scroll to given position with easing, callback will be invoked with instance after scrolling:
+
+```javascript
+instance.scrollTo(100, 100, 300, (scrollbar) => {
+    // ...
+});
+```
+
+### instance#addListener( fn )
+
+Register scrolling listener to scrollbar instance, callback will be invoked in every small scrolling.
+
+A `status object` is passed through callback with following properties:
+
+```javascript
+{
+    direction: {
+        // scrolling direction
+        x: 'none' | 'right' | 'left',
+        y: 'none' | 'up' | 'down'
+    },
+    offset: {
+        // scroll offset
+        x: 100,
+        y: 0
+    },
+    limit: {
+        // max scroll distance(px)
+        x: 1000,
+        y: 200
+    }
+}
+```
+
+**Be careful not to add time consuming listeners that will slow down scrolling.**
+
+### instance#removeListener( fn )
+
+Remove the given listeneer from listeners collection, like `Element.removeEventListener()`.
+
+### instance#infiniteScroll( callback, [threshold] )
+
+This is another useful method when you want to make infinite scrolling. Callback will be invoked with `status object` when you scrolling down over threshold. 
+
+Default threshold is 50(px) to bottom edge.
+
+```javascript
+instance.infiniteScroll((status) => {
+    // ...
+}, 100);
+```
+
+### instance#destroy()
+
+Remove this scrollbar instance:
+
+Before:
+
+```html
+<section data-scrollbar style="overflow: hidden">
+    <article class="scroll-content">
+        ...
+    </article>
+
+    <aside class="scrollbar-track scrollbar-track-x">
+        <div class="scrollbar-thumb scrollbar-thumb-x"></div>
+    </aside>
+    <aside class="scrollbar-track scrollbar-track-y">
+        <div class="scrollbar-thumb scrollbar-thumb-y"></div>
+    </aside>
+</section>
+```
+
+After:
+
+```html
+<section data-scrollbar style="overflow: auto">
+    ...
+</section>
+```
+
+### instance#getContentElem()
+
+Get scroll content element, which contains all of your contents within scrollbar:
+
+```javascript
+instance.getContentElem(); // <article class="scroll-content"> ... </article>
+```
+
+### instance#showTrack( direction )
+
+Show scrollbar track, you can choose whether 'x' or 'y' or 'both', default is 'both' which will show tracks both on x axis and y axis.
+
+### instance#hideTrack()
+
+Hide **all** track with 300ms debounce.
