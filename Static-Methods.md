@@ -2,6 +2,8 @@
 
 ### Scrollbar.init( element, [options] )
 
+[-> Available options](https://github.com/idiotWu/smooth-scrollbar/wiki/Scrollbar-Options)
+
 Init scrollbar on given element, and returns scrollbar instance:
 
 ```javascript
@@ -21,7 +23,7 @@ Automatically init scrollbar on all elements refer to selector `scrollbar, [scro
 ```
 
 ```javascript
-Scrollbar.initAll();
+Scrollbar.initAll(); // [ SmoothScrollbar, SmoothScrollbar, SmoothScrollbar ]
 ```
 
 ### Scrollbar.has( element )
@@ -51,7 +53,7 @@ Scrollbar.get(document.documentElement); // undefined
 Return an array that contains all scrollbar instances:
 
 ```javascript
-Scrollbar.getAll(); // [ SmoothScrollbar, SmooScrollbar, ... ]
+Scrollbar.getAll(); // [ SmoothScrollbar, SmoothScrollbar, ... ]
 
 ```
 
