@@ -4,7 +4,8 @@ Here's a hacking snippet to help you work happily with `SmoothScrollbar` and `So
 
 ```javascript
 const sortOpts = {
-    scroll: false
+    scroll: false, // prevent default scrolling
+    dragoverBubble: true // enable event propagation
 };
 
 if ('ontouchstart' in document) {
