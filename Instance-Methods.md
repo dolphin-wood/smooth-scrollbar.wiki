@@ -1,6 +1,6 @@
 ## Instance methods
 
-- [instance#update( [callback] )](#instanceupdate-callback-)
+- [instance#update()](#instanceupdate-callback-)
 - [instance#getSize()](#instancegetsize)
 - [instance#setPosition( x, y )](#instancesetposition-x-y-)
 - [instance#scrollTo( x, y, [duration], [callback] )](#instancescrollto-x-y-duration-callback-)
@@ -13,20 +13,15 @@
 - [instance#hideTrack()](#instancehidetrack)
 
 
-### instance#update( [callback] )
+### instance#update()
 
-By default, scrollbar is updated with **100ms** debounce. You can call `instance#update()` to force an update, this will be useful when you modified contents inside scrollbar.
-
-
-Callback will be invoked with scroolbar instance after scrollbar updated:
+By default, scrollbar is updated with **100ms** debounce. You can call `instance#update()` to force an update, this will be useful when you modified contents inside scrollbar:
 
 ```javascript
 // insert some content to scrollbar instance...
 
 // force an update
-instance.update((scrollbar) => {
-    // ...
-});
+instance.update();
 ```
 
 ### instance#getSize()
