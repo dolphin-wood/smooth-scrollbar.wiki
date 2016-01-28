@@ -1,6 +1,6 @@
 ## Instance methods
 
-- [instance#update( [async] )](#instanceupdate-callback-)
+- [instance#update( [async] )](#instanceupdate-async-)
 - [instance#getSize()](#instancegetsize)
 - [instance#setPosition( x, y )](#instancesetposition-x-y-)
 - [instance#scrollTo( x, y, [duration], [callback] )](#instancescrollto-x-y-duration-callback-)
