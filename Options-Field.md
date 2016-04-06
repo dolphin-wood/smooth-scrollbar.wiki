@@ -26,4 +26,4 @@ Confusing with the option field? Try editor tool [here](http://idiotwu.github.io
 - touchstart
 - wheel 
 
-[2]: For example, if you want to ignore all mouse event, your rules maybe `{ ignoreEvents: [/^mouse/] }`
+[2]: For example, if you want to ignore all mouse events, your rules maybe `{ ignoreEvents: [/^mouse/] }`
