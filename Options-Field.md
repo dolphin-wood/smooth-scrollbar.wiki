@@ -6,24 +6,24 @@
 | ignoreEvents | Array | [] | A list of events<sup>[1]</sup> names that are ignored, regex rules<sup>[2]</sup> are supported.|
 Confusing with the option field? Try editor tool [here](http://idiotwu.github.io/smooth-scrollbar/)!
 
-[1]: All handled events are:
+1. All handled events are:
 
-- blur
-- click
-- dragend
-- dragover
-- dragstart
-- focus
-- keydown
-- mousedown
-- mousemove
-- mouseup
-- resize
-- scroll
-- selectstart
-- touchend
-- touchmove
-- touchstart
-- wheel 
+ - blur
+ - click
+ - dragend
+ - dragover
+ - dragstart
+ - focus
+ - keydown
+ - mousedown
+ - mousemove
+ - mouseup
+ - resize
+ - scroll
+ - selectstart
+ - touchend
+ - touchmove
+ - touchstart
+ - wheel 
 
-[2]: For example, if you want to ignore all mouse events, your rules maybe `{ ignoreEvents: [/^mouse/] }`
+2. For example, if you want to ignore all mouse events, your rules maybe `{ ignoreEvents: [/^mouse/] }`
