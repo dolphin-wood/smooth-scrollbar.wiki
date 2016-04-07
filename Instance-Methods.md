@@ -188,7 +188,7 @@ Before:
 After:
 
 ```html
-<section data-scrollbar style="overflow: auto">
+<section data-scrollbar>
     ...
 </section>
 ```
