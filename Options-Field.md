@@ -2,7 +2,9 @@
 | parameter | type | default | description |
 | :--------: | :--: | :-----: | :----------: |
 | speed | Number | 1 | Scrolling speed scale.|
-| fricton | Number | 10 | Scrolling fricton, a percentage value within (1, 100) |
+| friction | Number | 10 | Scrolling friction, a percentage value within (1, 100) |
+| thumbMinWidth | Number | 20 | Minimal size for horizontal thumb. |
+| thumbMinHeight | Number | 20 | Minimal size for vertical thumb. |
 | ignoreEvents | Array | [] | A list of events<sup>[1]</sup> names that are ignored, regex rules<sup>[2]</sup> are supported.|
 Confusing with the option field? Try editor tool [here](http://idiotwu.github.io/smooth-scrollbar/)!
 
