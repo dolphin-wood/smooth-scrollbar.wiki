@@ -64,11 +64,13 @@ Alias for `instance#offset.x`
 
 - [instance#update( [async] )](#instanceupdate-async-)
 - [instance#getSize()](#instancegetsize)
-- [instance#setPosition( x, y )](#instancesetposition-x-y-)
+- [instance#setPosition( x, y, [withoutCallbacks] )](#instancesetposition-x-y-)
 - [instance#scrollTo( x, y, [duration], [callback] )](#instancescrollto-x-y-duration-callback-)
 - [instance#addListener( fn )](#instanceaddlistener-fn-)
 - [instance#removeListener( fn )](#instanceremovelistener-fn-)
 - [instance#infiniteScroll( callback, [threshold] )](#instanceinfinitescroll-callback-threshold-)
+- [[instance#clearMovement()](#clearMovement)]
+- [[instance#stop()](#stop)]
 - [instance#destroy()](#instancedestroy)
 - [instance#getContentElem()](#instancegetcontentelem)
 - [instance#showTrack( direction )](#instanceshowtrack-direction-)
@@ -106,9 +108,9 @@ Return the size of scrollbar container and scroll content, it may be something l
 ```
 
 
-#### instance#setPosition( x, y )
+#### instance#setPosition( x, y, [withoutCallbacks] )
 
-Like `window.scrollTo()`, scroll content will be set to the given position immediately.
+Like `window.scrollTo()`, scroll content will be set to the given position immediately. Set `withoutCallbacks` to `true` to disable callback functions temporarily.
 
 #### instance#scrollTo( x, y, [duration], [callback] )
 
@@ -163,6 +165,14 @@ instance.infiniteScroll((status) => {
     // ...
 }, 100);
 ```
+
+#### instance#clearMovement()
+
+Clear all movements and stop scrollbar immediately, will be useful when you want to stop scrollbar and set it to another position.
+
+### instance#stop()
+
+Alias for `#clearMovement()` method.
 
 #### instance#destroy()
 
