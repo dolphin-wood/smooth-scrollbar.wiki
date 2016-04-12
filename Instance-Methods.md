@@ -64,7 +64,7 @@ Alias for `instance#offset.x`
 
 - [instance#update( [async] )](#instanceupdate-async-)
 - [instance#getSize()](#instancegetsize)
-- [instance#setPosition( x, y, [withoutCallbacks] )](#instancesetposition-x-y-)
+- [instance#setPosition( x, y, [withoutCallbacks] )](#instancesetposition-x-y-withoutcallbacks-)
 - [instance#scrollTo( x, y, [duration], [callback] )](#instancescrollto-x-y-duration-callback-)
 - [instance#addListener( fn )](#instanceaddlistener-fn-)
 - [instance#removeListener( fn )](#instanceremovelistener-fn-)
