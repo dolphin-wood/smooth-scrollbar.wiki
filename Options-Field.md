@@ -5,8 +5,10 @@
 | friction | Number | 10 | Scrolling friction, a percentage value within (1, 100) |
 | thumbMinWidth | Number | 20 | Minimal size for horizontal thumb. |
 | thumbMinHeight | Number | 20 | Minimal size for vertical thumb. |
+| continuousScrolling | Boolean | false | Whether allow upper scrollable content to continue scrolling when current scrollbar reaches edge. |
 | ignoreEvents | Array | [] | A list of events<sup>[1]</sup> names that are ignored, regex rules<sup>[2]</sup> are supported.|
-Confusing with the option field? Try editor tool [here](http://idiotwu.github.io/smooth-scrollbar/)!
+
+**Confusing with the option field? Try editor tool [here](http://idiotwu.github.io/smooth-scrollbar/)!**
 
 1. All handled events are:
 
