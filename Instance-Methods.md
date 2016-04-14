@@ -71,8 +71,8 @@ Alias for `instance#offset.x`
 - [instance#addListener( fn )](#instanceaddlistener-fn-)
 - [instance#removeListener( fn )](#instanceremovelistener-fn-)
 - [instance#infiniteScroll( callback, [threshold] )](#instanceinfinitescroll-callback-threshold-)
-- [[instance#clearMovement()](#clearMovement)]
-- [[instance#stop()](#stop)]
+- [instance#clearMovement()](#clearMovement)
+- [instance#stop()](#stop)
 - [instance#destroy()](#instancedestroy)
 - [instance#getContentElem()](#instancegetcontentelem)
 - [instance#showTrack( direction )](#instanceshowtrack-direction-)
