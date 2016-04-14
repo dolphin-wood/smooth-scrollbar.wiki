@@ -81,7 +81,7 @@ Alias for `instance#offset.x`
 
 #### instance#update( [async] )
 
-By default, scrollbar is updated with **100ms** debounce. You can call `instance#update()` to force an update, this will be useful when you modified contents inside scrollbar:
+Scrollbar is automatically updated with **100ms** debounce. You can call `instance#update()` to force an update, this will be useful when you modified contents inside scrollbar:
 
 ```javascript
 // insert some content to scrollbar instance...
