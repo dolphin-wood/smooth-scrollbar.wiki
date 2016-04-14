@@ -2,5 +2,5 @@
 
 ## API Documents
 
-- [Scrollbar API Documents](https://github.com/idiotWu/smooth-scrollbar/wiki/Static-Methods)
+- [Static Methods Documents](https://github.com/idiotWu/smooth-scrollbar/wiki/Static-Methods)
 - [Instance API Documents](https://github.com/idiotWu/smooth-scrollbar/wiki/Instance-Methods)
