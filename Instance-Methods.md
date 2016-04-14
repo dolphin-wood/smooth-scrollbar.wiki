@@ -67,6 +67,7 @@ Alias for `instance#offset.x`
 - [instance#setPosition( x, y, [withoutCallbacks] )](#instancesetposition-x-y-withoutcallbacks-)
 - [instance#scrollTo( x, y, [duration], [callback] )](#instancescrollto-x-y-duration-callback-)
 - [instance#scrollIntoView( elem, [options] )](#instancescrollintoview-elem-options-)
+- [instance#isVisible( elem )](#instanceisvisible-elem-)
 - [instance#addListener( fn )](#instanceaddlistener-fn-)
 - [instance#removeListener( fn )](#instanceremovelistener-fn-)
 - [instance#infiniteScroll( callback, [threshold] )](#instanceinfinitescroll-callback-threshold-)
@@ -132,6 +133,10 @@ Scroll target element into visible area of scrollbar, like DOM method `element.s
 | offsetTop | Number | 0 | scrolling stop offset to top edge of container |
 | offsetLeft | Number | 0 | scrolling stop offset to left edge of container |
 | onlyScrollIfNeeded | Boolean | false | whether to scroll container when target element is visible |
+
+#### instance#isVisible( elem )
+
+Check if an element is visible in the current view area.
 
 #### instance#addListener( fn )
 
