@@ -75,8 +75,8 @@ Alias for `instance#offset.x`
 - [instance#stop()](#stop)
 - [instance#destroy()](#instancedestroy)
 - [instance#getContentElem()](#instancegetcontentelem)
-- [instance#showTrack( direction )](#instanceshowtrack-direction-)
-- [instance#hideTrack()](#instancehidetrack)
+- [instance#showTrack( [direction] )](#instanceshowtrack-direction-)
+- [instance#hideTrack( [direction] )](#instancehidetrack-direction-)
 
 
 #### instance#update( [async] )
@@ -227,10 +227,10 @@ Get scroll content element, which contains all of your contents within scrollbar
 instance.getContentElem(); // <article class="scroll-content"> ... </article>
 ```
 
-#### instance#showTrack( direction )
+#### instance#showTrack( [direction] )
 
 Show scrollbar track, you can choose whether 'x' or 'y' or 'both', default is 'both' which will show tracks both on x axis and y axis.
 
-#### instance#hideTrack()
+#### instance#hideTrack( [direction] )
 
-Hide **all** track with 300ms debounce.
+Like `showTrack` method, but for hiding the track on specific direction.
