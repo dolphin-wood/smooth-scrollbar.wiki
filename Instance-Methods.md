@@ -70,6 +70,8 @@ Alias for `instance#offset.x`
 - [instance#isVisible( elem )](#instanceisvisible-elem-)
 - [instance#addListener( fn )](#instanceaddlistener-fn-)
 - [instance#removeListener( fn )](#instanceremovelistener-fn-)
+- [instance#unregisterEvents( regex [, regex [,...regex] ] )](#instanceunregisterevents-regex--regex-regex--)
+- [instance#registerEvents( regex [, regex [,...regex] ] )](#instanceregisterevents-regex--regex-regex--)
 - [instance#infiniteScroll( callback, [threshold] )](#instanceinfinitescroll-callback-threshold-)
 - [instance#clearMovement()](#clearMovement)
 - [instance#stop()](#stop)
@@ -181,6 +183,38 @@ instance.infiniteScroll((status) => {
     // ...
 }, 100);
 ```
+
+#### instance#unregisterEvents( regex [, regex [,...regex] ] )
+
+Remove DOM event handlers that match regex rules, use it like:
+
+```javascript
+instance.unregisterEvents(/touch/, /key/);
+```
+
+All handled events are:
+
+ - blur
+ - click
+ - dragend
+ - dragover
+ - dragstart
+ - focus
+ - keydown
+ - mousedown
+ - mousemove
+ - mouseup
+ - resize
+ - scroll
+ - selectstart
+ - touchend
+ - touchmove
+ - touchstart
+ - wheel 
+
+#### instance#registerEvents( regex [, regex [,...regex] ] )
+
+Recover events that are unregistered.
 
 #### instance#clearMovement()
 
