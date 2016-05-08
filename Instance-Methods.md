@@ -267,4 +267,4 @@ Show scrollbar track, you can choose whether 'x' or 'y' or 'both', default is 'b
 
 #### instance#hideTrack( [direction] )
 
-Like `showTrack` method, but for hiding the track on specific direction.
+Like `showTrack` method, but for hiding the track on specified direction.
