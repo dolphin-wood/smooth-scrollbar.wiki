@@ -92,7 +92,7 @@ Scrollbar is automatically updated with **100ms** debounce. You can call `instan
 instance.update();
 ```
 
-By default, update will operate asynchronously, set `async` to `false` to update synchronously.
+By default, update will operate *synchronously*, set `async` to `true` to update asynchronously (in next frame).
 
 #### instance#getSize()
 
