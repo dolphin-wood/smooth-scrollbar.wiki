@@ -5,8 +5,8 @@
 - [Scrollbar.has( element )](#scrollbarhas-element-)
 - [Scrollbar.get( element )](#scrollbarget-element-)
 - [Scrollbar.getAll()](#scrollbargetall)
-- [Scrollbar.destroy( element )](#scrollbardestroy-element-)
-- [Scrollbar.destroyAll()](#scrollbardestroyall)
+- [Scrollbar.destroy( element, [isRemoval] )](#scrollbardestroy-element-isremoval-)
+- [Scrollbar.destroyAll( [isRemoval] )](#scrollbardestroyall-isremoval-)
 
 ### Scrollbar.init( element, [options] )
 
@@ -66,10 +66,10 @@ Scrollbar.getAll(); // [ SmoothScrollbar, SmoothScrollbar, ... ]
 ```
 
 
-### Scrollbar.destroy( element )
+### Scrollbar.destroy( element, [isRemoval] )
 
 Remove scrollbar on the given element, same as `scrollbar#destroy()` method.
 
-### Scrollbar.destroyAll()
+### Scrollbar.destroyAll( [isRemoval] )
 
 Remove all scrollbar instances.
