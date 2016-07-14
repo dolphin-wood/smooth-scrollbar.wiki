@@ -75,7 +75,7 @@ Alias for `instance#offset.x`
 - [instance#infiniteScroll( callback, [threshold] )](#instanceinfinitescroll-callback-threshold-)
 - [instance#clearMovement()](#clearMovement)
 - [instance#stop()](#stop)
-- [instance#destroy()](#instancedestroy)
+- [instance#destroy( [isRemoval] )](#instancedestroy-isremoval-)
 - [instance#getContentElem()](#instancegetcontentelem)
 - [instance#showTrack( [direction] )](#instanceshowtrack-direction-)
 - [instance#hideTrack( [direction] )](#instancehidetrack-direction-)
@@ -224,7 +224,7 @@ Clear all movements and stop scrollbar immediately, will be useful when you want
 
 Alias for `#clearMovement()` method.
 
-#### instance#destroy()
+#### instance#destroy( [isRemoval] )
 
 Remove this scrollbar instance:
 
