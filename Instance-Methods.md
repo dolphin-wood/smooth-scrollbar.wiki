@@ -253,6 +253,8 @@ After:
 </section>
 ```
 
+If `isRemoval` is set to true (i.e. elements will unmount from DOM), DOM structure will **stay what it is**, no replacement will happen.
+
 #### instance#getContentElem()
 
 Get scroll content element, which contains all of your contents within scrollbar:
