@@ -83,7 +83,7 @@ Alias for `instance#offset.x`
 
 #### instance#update( [async] )
 
-Scrollbar is automatically updated with **100ms** debounce. You can call `instance#update()` to force an update, this will be useful when you modified contents inside scrollbar:
+Scrollbars are automatically updated with **100ms** debounce (or `childList` changes if `MutationObserver` is supported). You can call `instance#update()` to force an update, this will be useful when you modified contents inside scrollbar:
 
 ```javascript
 // insert some content to scrollbar instance...
@@ -92,7 +92,7 @@ Scrollbar is automatically updated with **100ms** debounce. You can call `instan
 instance.update();
 ```
 
-By default, update will operate *synchronously*, set `async` to `true` to update asynchronously (in next frame).
+By default, updating will operate *synchronously*, set `async` to `true` to update asynchronously (in next frame).
 
 #### instance#getSize()
 
@@ -128,7 +128,7 @@ instance.scrollTo(100, 100, 300, (scrollbar) => {
 
 #### instance#scrollIntoView( elem, [options] )
 
-Scroll target element into visible area of scrollbar, like DOM method `element.scrollIntoView()`. Following options are supported:
+Scroll target element into visible area of scrollbar, like DOM method `element.scrollIntoView()`. This will be helpful when you want to create some anchors. Following options are supported:
 
 | parameter | type | default | description |
 | :-------: | :--: | :-----: | :----------: |
@@ -142,7 +142,7 @@ Check if an element is visible in the current view area.
 
 #### instance#addListener( fn )
 
-Register scrolling listener to scrollbar instance, callback will be invoked in every small scrolling.
+Register scrolling listener to scrollbar instance, callbacks will be invoked in every small scrolling.
 
 A `status object` is passed through callback with following properties:
 
@@ -166,7 +166,7 @@ A `status object` is passed through callback with following properties:
 }
 ```
 
-**Be careful not to add time consuming listeners that will slow down scrolling.**
+**Be careful not to add time-consuming listeners that will slow down scrolling.**
 
 #### instance#removeListener( fn )
 
@@ -174,9 +174,9 @@ Remove the given listeneer from listeners collection, like `Element.removeEventL
 
 #### instance#infiniteScroll( callback, [threshold] )
 
-This is another useful method when you want to make infinite scrolling. Callback will be invoked with `status object` when you scrolling down over threshold. 
+This is another useful method when you want to make infinite scrolling. Callbacks will be invoked with `status object` when you scrolling down over a threshold. 
 
-Default threshold is 50(px) to bottom edge.
+The default threshold is 50(px) to bottom edge.
 
 ```javascript
 instance.infiniteScroll((status) => {
@@ -257,7 +257,7 @@ If `isRemoval` is set to true (i.e. elements will unmount from DOM), DOM structu
 
 #### instance#getContentElem()
 
-Get scroll content element, which contains all of your contents within scrollbar:
+Get content element of the scrollbar, which contains all of your contents within scrollbar. In other words, all contents that you've put them into target element, will be moved here after you initialized the scrollbar.
 
 ```javascript
 instance.getContentElem(); // <article class="scroll-content"> ... </article>
@@ -265,7 +265,7 @@ instance.getContentElem(); // <article class="scroll-content"> ... </article>
 
 #### instance#showTrack( [direction] )
 
-Show scrollbar track, you can choose whether 'x' or 'y' or 'both', default is 'both' which will show tracks both on x axis and y axis.
+Show scrollbar track, you can choose whether 'x' or 'y' or 'both', default is 'both' which will show tracks both on x-axis and y-axis.
 
 #### instance#hideTrack( [direction] )
 
