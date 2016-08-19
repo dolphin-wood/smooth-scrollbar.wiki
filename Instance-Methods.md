@@ -220,7 +220,7 @@ Recover events that are unregistered.
 
 Clear all movements and stop scrollbar immediately, will be useful when you want to stop scrollbar and set it to another position.
 
-### instance#stop()
+#### instance#stop()
 
 Alias for `#clearMovement()` method.
 
