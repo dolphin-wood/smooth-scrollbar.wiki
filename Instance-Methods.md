@@ -131,7 +131,7 @@ instance.scrollTo(100, 100, 300, (scrollbar) => {
 Scroll target element into visible area of scrollbar, like DOM method `element.scrollIntoView()`. This will be helpful when you want to create some anchors. Following options are supported:
 
 | parameter | type | default | description |
-| :-------: | :--: | :-----: | :----------: |
+| :-------: | :--: | :-----: | :---------- |
 | offsetTop | Number | 0 | scrolling stop offset to top edge of container |
 | offsetLeft | Number | 0 | scrolling stop offset to left edge of container |
 | onlyScrollIfNeeded | Boolean | false | whether to scroll container when target element is visible |
