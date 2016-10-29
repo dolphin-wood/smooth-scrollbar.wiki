@@ -253,11 +253,11 @@ After:
 </section>
 ```
 
-If `isRemoval` is set to true (i.e. elements will unmount from DOM), DOM structure will **stay what it is**, no replacement will happen.
+If `isRemoval` is set to true (i.e. elements will be unmounted from DOM), DOM structure will **stay what it is**, no replacement will happen.
 
 #### instance#getContentElem()
 
-Get content element of the scrollbar, which contains all of your contents within scrollbar. In other words, all contents that you've put them into target element, will be moved here after you initialized the scrollbar.
+Get content element of the scrollbar, which contains all of your contents within scrollbar. In other words, all contents that you've put them into target element will be moved here after you initialized the scrollbar.
 
 ```javascript
 instance.getContentElem(); // <article class="scroll-content"> ... </article>
