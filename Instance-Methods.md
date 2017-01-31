@@ -1,5 +1,11 @@
 ## Instance methods and properties
 
+An `instance` is what you get from `Scrollbar.init()` method:
+
+```js
+const instance = Scrollbar.init(elem)
+```
+
 ### Properties
 
 - [instance#targets](#instancetargets)
